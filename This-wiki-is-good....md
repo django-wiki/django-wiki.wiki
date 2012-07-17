@@ -1,0 +1,1 @@
+But it could get even better with django-wiki!
