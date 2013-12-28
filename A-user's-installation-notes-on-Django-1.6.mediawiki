@@ -86,4 +86,4 @@ python manage.py runserver
 # Created second_page with wikilink
 # Could not create wikilinks of the form &#91;&#91;this|that&#93;&#93;
 # Could not save second page: "There was an error creating this article: Your database backend doesn't behave properly when autocommit is off. Turn it on before using 'atomic'."
-# setting 'AUTOCOMMIT': True has no effect. Turning on ATOMIC_REQUESTS causes an exception in validate_no_atomic_block in django/db/backends/__init__.py 
+# setting 'AUTOCOMMIT': True has no effect. Turning on ATOMIC_REQUESTS causes an exception in validate_no_atomic_block in <code>django/db/backends/__init__.py</code>
