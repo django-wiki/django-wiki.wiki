@@ -1,0 +1,89 @@
+I installed django-wiki in a VirtualEnv on a Raspberry Pi a few days ago, and this is how it went.
+
+<pre>
+ssh pi@rpi
+virtualenv -p /usr/bin/python3 django-wiki-ve
+cd django-wiki-ve/
+source bin/activate
+pip install Pillow Django git+git://github.com/benjaoming/django-wiki.git
+</pre>
+# Ah, no Python 3 support, OK.
+<pre>
+deactivate
+cd
+rm -r django-wiki-ve/
+</pre>
+# Try again
+<pre>
+virtualenv django-wiki-ve
+cd django-wiki-ve/
+source bin/activate
+pip install Pillow Django git+git://github.com/benjaoming/django-wiki.git
+pip install ipython
+django-admin.py 
+django-admin.py startproject test1
+cd test1
+python manage.py startapp wiki1
+cd test1
+vim settings.py
+</pre>
+#https://github.com/benjaoming/django-wiki/blob/master/README.md
+##"Configure settings.INSTALLED_APPS"
+#Set tz and locale
+#Django 1.6 defaults OK (sqlite3)
+<pre>
+cd ..
+python manage.py syncdb
+#django-wiki: needs django.core.context_processors.request in TEMPLATE_CONTEXT_PROCESSORS
+vim test1/settings.py
+</pre>
+# https://github.com/benjaoming/django-wiki/blob/master/README.md
+## "Configure TEMPLATE_CONTEXT_PROCESSORS"
+## Used example setting for Django 1.5
+<pre>
+python manage.py syncdb
+</pre>
+# wiki.urlpath: 'site' has a relation with model &lt;class 'django.contrib.sites.models.Site'&gt;, which has either not been installed or is abstract.
+<pre>
+vim test1/urls.py
+</pre>
+# "Include urlpatterns"
+<pre>
+python manage.py syncdb
+</pre>
+#wiki.urlpath: 'site' has a relation with model &lt;class 'django.contrib.sites.models.Site'&gt;, which has either not been installed or is abstract.
+# Added 'django.contrib.sites', to INSTALLED_APPS as per http://stackoverflow.com/questions/20026728/django-cms-fails-to-syncdb-or-migrate , i.e. this is required for Django 1.6
+<pre>
+python manage.py syncdb
+</pre>
+# No error :)
+# Create Django su.
+<pre>
+python manage.py migrate
+</pre>
+# Completed OK.
+<pre>
+cd ..
+chmod -R go-rwx .
+cd test1
+python manage.py runserver 
+</pre>
+#Get an error web page about sites, Google it, find
+##https://docs.djangoproject.com/en/dev/ref/settings/?from=olddocs#site-id
+##https://groups.google.com/forum/#!topic/django-users/QDfMzM2dqns
+#^C 
+<pre>
+vim test1/settings.py
+</pre>
+#SITE_ID = 1
+<pre>
+python manage.py syncdb
+python manage.py migrate #not necessary? 
+python manage.py runserver
+</pre>
+# Logged in with su OK
+# Created root page
+# Created second_page with wikilink
+# Could not create wikilinks of the form &#91;&#91;this|that&#93;&#93;
+# Could not save second page: "There was an error creating this article: Your database backend doesn't behave properly when autocommit is off. Turn it on before using 'atomic'."
+# setting 'AUTOCOMMIT': True has no effect. Turning on ATOMIC_REQUESTS causes an exception in validate_no_atomic_block in django/db/backends/__init__.py 
