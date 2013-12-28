@@ -7,7 +7,7 @@ cd django-wiki-ve/
 source bin/activate
 pip install Pillow Django git+git://github.com/benjaoming/django-wiki.git
 </pre>
-# Ah, no Python 3 support, OK.
+# Ah, no Python 3 support for django-wiki yet, OK.
 <pre>
 deactivate
 cd
