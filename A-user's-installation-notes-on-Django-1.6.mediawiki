@@ -18,7 +18,7 @@ rm -r django-wiki-ve/
 virtualenv django-wiki-ve
 cd django-wiki-ve/
 source bin/activate
-pip install Pillow Django git+git://github.com/benjaoming/django-wiki.git
+pip install Pillow Django git+https://github.com/benjaoming/django-wiki.git
 pip install ipython
 django-admin.py 
 django-admin.py startproject test1
