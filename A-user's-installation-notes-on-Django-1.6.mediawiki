@@ -105,3 +105,5 @@ Running setup.py install for sorl-thumbnail
                                        ^
     SyntaxError: invalid syntax
 </pre>
+# Move to the python 3 branch
+## pip install --upgrade "git+https://github.com/benjaoming/django-wiki.git@python3"
