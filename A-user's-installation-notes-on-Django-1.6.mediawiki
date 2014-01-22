@@ -27,7 +27,7 @@ python manage.py startapp wiki1
 cd test1
 vim settings.py
 </pre>
-#[https://github.com/benjaoming/django-wiki/blob/master/README.md]
+#[https://github.com/benjaoming/django-wiki/blob/master/docs/installation.rst]
 ##"Configure settings.INSTALLED_APPS"
 #Set tz and locale
 #Django 1.6 defaults OK (sqlite3)
