@@ -93,6 +93,8 @@ python manage.py runserver
 # This was a red herring: .map files are for jQuery development only
 
 # It looks like the wiki needs a settings.py file, but where does it go?
+
+# Nope, that wasn't it, I needed <code>pip install pygments</code> and to restart the server
 == pyvenv-3.3 instructions ==
 # Follow the pip install instructions [here](http://www.pip-installer.org/en/latest/installing.html)
 # curl -O https://raw.github.com/pypa/pip/master/contrib/get-pip.py
