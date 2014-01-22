@@ -89,6 +89,7 @@ python manage.py runserver
 # setting 'AUTOCOMMIT': True has no effect. Turning on ATOMIC_REQUESTS causes an exception in validate_no_atomic_block in <code>django/db/backends/ _ _init _ _.py</code>
 
 == pyvenv-3.3 instructions ==
-# curl -O http://python-distribute.org/distribute_setup.py
-# easy_install pip
+# Follow the pip install instructions [here](http://www.pip-installer.org/en/latest/installing.html)
+# curl -O https://raw.github.com/pypa/pip/master/contrib/get-pip.py
+# python get-pip.py
 # pip install git+https://github.com/mariocesar/sorl-thumbnail.git git+https://github.com/benjaoming/django-wiki.git@python3
