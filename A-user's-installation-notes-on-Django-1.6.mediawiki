@@ -37,7 +37,7 @@ python manage.py syncdb
 #django-wiki: needs django.core.context_processors.request in TEMPLATE_CONTEXT_PROCESSORS
 vim test1/settings.py
 </pre>
-# [https://github.com/benjaoming/django-wiki/blob/master/README.md]
+# [https://github.com/benjaoming/django-wiki/blob/master/docs/installation.rst]
 ## "Configure TEMPLATE_CONTEXT_PROCESSORS"
 ## Used example setting for Django 1.5
 <pre>
