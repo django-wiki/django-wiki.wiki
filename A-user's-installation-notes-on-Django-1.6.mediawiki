@@ -87,7 +87,12 @@ python manage.py runserver
 # Could not create wikilinks of the form &#91;&#91;this|that&#93;&#93;
 # Could not save second page: "There was an error creating this article: Your database backend doesn't behave properly when autocommit is off. Turn it on before using 'atomic'."
 # setting 'AUTOCOMMIT': True has no effect. Turning on ATOMIC_REQUESTS causes an exception in validate_no_atomic_block in <code>django/db/backends/ _ _init _ _.py</code>
+== codehilite wasn't working ==
+# 404 on /static/wiki/js/jquery-1.10.2.min.map
+# Set up STATIC_* as per [https://docs.djangoproject.com/en/1.6/howto/static-files/]
+# This was a red herring: .map files are for jQuery development only
 
+# It looks like the wiki needs a settings.py file, but where does it go?
 == pyvenv-3.3 instructions ==
 # Follow the pip install instructions [here](http://www.pip-installer.org/en/latest/installing.html)
 # curl -O https://raw.github.com/pypa/pip/master/contrib/get-pip.py
