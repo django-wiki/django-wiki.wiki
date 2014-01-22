@@ -78,7 +78,7 @@ vim test1/settings.py
 #SITE_ID = 1
 <pre>
 python manage.py syncdb
-python manage.py migrate #not necessary? 
+python manage.py migrate
 python manage.py runserver
 </pre>
 # Logged in with su OK
