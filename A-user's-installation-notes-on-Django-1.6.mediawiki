@@ -1,4 +1,4 @@
-I installed django-wiki in a VirtualEnv on a Raspberry Pi a few days ago, and this is how it went. It now works OK on 2.7 on the rpi
+I installed django-wiki in a VirtualEnv on a Raspberry Pi a few days ago, and this is how it went. It now works OK on 2.7 on the rpi. I've not tested all the features, e.g. image uploads.
 
 <pre>
 ssh pi@rpi
