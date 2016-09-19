@@ -12,7 +12,7 @@ Add a new Page in the cms, select the integration as part of the page's advanced
     from cms.apphook_pool import apphook_pool
     from django.utils.translation import ugettext_lazy as _
     from wiki.urls import get_pattern as get_wiki_pattern
-    from django_notify.urls import get_pattern as get_notify_pattern
+    from django_nyt.urls import get_pattern as get_notify_pattern
      
     
     class WikiApphook(CMSApp):
